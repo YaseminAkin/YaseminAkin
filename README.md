@@ -4,7 +4,7 @@
 <table>
   <tr>
     <td valign="top"><img src="./avi-ascii.svg" width="370" alt="ASCII portrait of Yasemin" /></td>
-    <td valign="top"><img src="./info-card.svg" width="490" alt="Now: MSc AI for Sustainable Development at UCL, researcher at Nexus Labs (UCL AI Society). Previously data scientist and customer analyst at Vodafone, applied AI at NavigaAI, software engineering at Quin AI. BSc Computer Engineering, Bilkent. Interests: trustworthy AI, AI safety, generative AI." /></td>
+    <td valign="top"><img src="./info-card.svg" width="490" alt="Now: MSc AI for Sustainable Development at UCL. Previously data scientist and customer analyst at Vodafone, applied AI at NavigaAI, software engineering at Quin AI. BSc Computer Engineering, Bilkent. Interests: trustworthy AI, AI safety, generative AI." /></td>
   </tr>
 </table>
 
