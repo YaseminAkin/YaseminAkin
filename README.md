@@ -11,7 +11,7 @@
 <br>
 
 <h3><code>yaseminakin@github ~ $ ls ~/toolkit</code></h3>
-<img src="./toolkit.svg" width="860" alt="Python, R, Java, C++, SQL, Pandas, PySpark, scikit-learn, PyTorch, Keras, TensorFlow, OpenCV, LangChain, LangGraph, LangSmith, MLflow, Docker, Redis, Grafana, GitHub Actions, Fly.io, Git, Flask, Spring Boot, RESTful APIs, React, React Native, Streamlit" />
+<img src="./toolkit.svg" width="860" alt="Python, R, Java, C++, SQL, Pandas, PySpark, scikit-learn, PyTorch, Keras, OpenCV, LangChain, LangGraph, LangSmith, MLflow, Docker, Redis, Grafana, GitHub Actions, Fly.io, Git, Flask, Spring Boot, RESTful APIs, React, React Native, Streamlit" />
 
 <br><br>
 
