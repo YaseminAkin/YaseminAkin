@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 640px)" srcset="./desk-mobile.svg">
-  <img src="./desk.svg" width="100%" alt="Pixel-art desk at night: a laptop writing code, a neural network on the monitor, coffee, books and a window over London. Previously: Vodafone, Data Scientist then Customer Analyst; NavigaAI, Applied AI; Quin AI, SWE. Currently building: ML serving platform and ReWear.">
+  <img src="./desk.svg" width="100%" alt="Pixel-art desk at night: a laptop writing code, a neural network on the monitor, coffee, books and a window over London. Previously: Vodafone, Data Scientist then Customer Analyst; Naviga AI, Applied AI; Quin AI, SWE. Currently building: ML model serving platform and ReWear.">
 </picture>
 
 <picture>
