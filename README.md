@@ -1,16 +1,9 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 640px)" srcset="./desk-mobile.svg">
+  <img src="./desk.svg" width="100%" alt="Pixel-art desk at night: a laptop writing code, a neural network on the monitor, coffee, books and a window over London. Previously: Vodafone, Data Scientist then Customer Analyst; NavigaAI, Applied AI; Quin AI, SWE. Currently building: ML serving platform and ReWear.">
+</picture>
 
-<h3><code>yaseminakin@github ~ $ whoami</code></h3>
-<table>
-  <tr>
-    <td valign="top"><img src="./avi-ascii.svg" width="370" alt="ASCII portrait of Yasemin" /></td>
-    <td valign="top"><img src="./info-card.svg" width="490" alt="Now: MSc AI for Sustainable Development at UCL. Previously data scientist and customer analyst at Vodafone, applied AI at NavigaAI, software engineering at Quin AI. BSc Computer Engineering, Bilkent. Interests: trustworthy AI, AI safety, generative AI." /></td>
-  </tr>
-</table>
-
-<br>
-
-<h3><code>yaseminakin@github ~ $ ls ~/toolkit</code></h3>
-<img src="./toolkit.svg" width="860" alt="Python, R, Java, C++, SQL, Pandas, PySpark, scikit-learn, PyTorch, Keras, OpenCV, LangChain, LangGraph, LangSmith, MLflow, Docker, Redis, Grafana, GitHub Actions, Fly.io, Git, Flask, Spring Boot, RESTful APIs, React, React Native, Streamlit" />
-
-</div>
+<picture>
+  <source media="(max-width: 640px)" srcset="./stack-mobile.svg">
+  <img src="./stack.svg" width="100%" alt="Languages and databases: Python, R, Java, C++, SQL, HiveQL, MongoDB, Redis. Data and ML: Pandas, NumPy, Apache Spark (PySpark), Scikit-learn, PyTorch, Keras, OpenCV. LLMs and agents: LangChain, LangGraph, LangSmith, LLM APIs, Claude Code, OpenAI Codex. MLOps and cloud: MLflow, Docker, Grafana, GitHub Actions, CI/CD, Fly.io, AWS EC2, Git. Build: Flask, Spring Boot, RESTful APIs, React, React Native, Streamlit, Selenium.">
+</picture>
