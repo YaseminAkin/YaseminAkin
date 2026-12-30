@@ -13,11 +13,4 @@
 <h3><code>yaseminakin@github ~ $ ls ~/toolkit</code></h3>
 <img src="./toolkit.svg" width="860" alt="Python, R, Java, C++, SQL, Pandas, PySpark, scikit-learn, PyTorch, Keras, OpenCV, LangChain, LangGraph, LangSmith, MLflow, Docker, Redis, Grafana, GitHub Actions, Fly.io, Git, Flask, Spring Boot, RESTful APIs, React, React Native, Streamlit" />
 
-<br><br>
-
-<h3><code>yaseminakin@github ~ $ ./contact.sh</code></h3>
-<a href="https://www.linkedin.com/in/yaseminakin2003"><code>linkedin.com/in/yaseminakin2003</code></a>
-<br>
-<sub>open to applied AI / ML engineering and data scientist roles in London</sub>
-
 </div>
